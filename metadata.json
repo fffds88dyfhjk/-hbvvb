@@ -1,0 +1,6 @@
+{
+  "name": "싸바나: 발정, 애완동물 키우기",
+  "description": "작품 공식 소개 홈페이지 - 싸바나: 발정, 애완동물 키우기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
